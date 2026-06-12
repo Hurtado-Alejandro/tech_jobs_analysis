@@ -1,0 +1,3 @@
+.venv/
+data/raw/postings.csv
+data/processed/dataset_final.csv
